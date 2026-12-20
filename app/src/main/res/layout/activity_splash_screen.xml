@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <!-- Konten Utama di Tengah Layar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- [GAMBAR DUMMY]: Ganti file res/drawable/logo_ghate_hunt.png dengan logo asli -->
+        <ImageView
+            android:id="@+id/ivLogoSplash"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:contentDescription="Logo Ghate Hunt"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo_ghate_hunt" />
+
+        <TextView
+            android:id="@+id/tvTitleSplash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.08"
+            android:text="GHATE HUNT"
+            android:textColor="#1A1A1A"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTaglineSplash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="Journey Together. Hunt Together. Triumph\nTogether. Go Wild Together!"
+            android:textColor="#424242"
+            android:textSize="13sp" />
+
+        <!-- Garis Pemisah -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="1.5dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:background="#BDBDBD" />
+
+        <TextView
+            android:id="@+id/tvInspired"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inspired by Monster Hunter Game"
+            android:textColor="#616161"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Indikator Loading di Bagian Bawah -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="36dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/dot_inactive" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/dot_active" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_inactive" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Memuat..."
+            android:textColor="#616161"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</RelativeLayout>
